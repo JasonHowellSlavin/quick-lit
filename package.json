@@ -1,0 +1,12 @@
+{
+  "name": "1001-album-zimaz",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "http-server": "^14.1.1",
+    "lit": "^3.3.1"
+  },
+  "scripts": {
+    "start": "http-server -p 8089"
+  }
+}
